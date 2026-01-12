@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>  <!-- ADDED THIS LINE -->
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2>MyPortfolio</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="videoDemo.html">Video Demo</a></li>
+            <li><a href="sitereport.html">Site Report</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+    
+    <main>
+        <div class="content-box">
+            <h1>Contact Me</h1>
+            
+            <div class="contact-info">
+                <h2>My Contact Details</h2>
+                <p><strong>Email:</strong> your.email@example.com</p>
+                <p><strong>Phone:</strong> +977 98XXXXXXX</p>
+                <p><strong>GitHub:</strong> github.com/yourusername</p>
+                <p><strong>Location:</strong> Kathmandu, Nepal</p>
+            </div>
+            
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+                <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Bishram Pahadi. CSY1063 Web Development Assignment.</p>
+    </footer>
+</body>
+</html>

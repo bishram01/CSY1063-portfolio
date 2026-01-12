@@ -3,31 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio | Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>  <!-- ADDED THIS LINE -->
 </head>
 <body>
-
-<header>
     <nav>
-        <ul>
+        <div class="logo">
+            <h2>MyPortfolio</h2>
+        </div>
+        <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="project.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
-            <li><a href="videoDemo.html">Video</a></li>
+            <li><a href="videoDemo.html">Video Demo</a></li>
             <li><a href="sitereport.html">Site Report</a></li>
         </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
     </nav>
-</header>
-
-<main>
-    <h1>My Projects</h1>
-    <p>Projects will be added here.</p>
-</main>
-
-<footer>
-    <p>© 2026 Bishram</p>
-</footer>
-
+    
+    <main>
+        <div class="content-box">
+            <h1>My Projects</h1>
+            <p>Here are some projects I'm working on:</p>
+            
+            <!-- Project Grid -->
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>This website you're viewing right now!</p>
+                    <p>HTML, CSS, JavaScript, Responsive Design</p>
+                </div>
+                <div class="project-card">
+                    <h3>Coming Soon</h3>
+                    <p>More projects will be added in Term 2</p>
+                    <p>JavaScript applications and more</p>
+                </div>
+                <div class="project-card">
+                    <h3>Coming Soon</h3>
+                    <p>More projects will be added later</p>
+                    <p>React, Node.js, and databases</p>
+                </div>
+                <div class="project-card">
+                    <h3>Coming Soon</h3>
+                    <p>Placeholder for future projects</p>
+                    <p>Web applications and APIs</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Bishram Pahadi CSY1063 Web Development Assignment.</p>
+    </footer>
 </body>
 </html>
